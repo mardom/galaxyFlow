@@ -1,0 +1,15 @@
+[project]
+name = "galaxyflow-repro"
+version = "0.1.0"
+description = "PyTorch implementation of GalaxyFlow 1.0 (CNF + EnBiD) and GalaxyFlow 2.0 (CFM) on h277"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.7",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+]
+
+[tool.uv]
+package = false

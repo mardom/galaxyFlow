@@ -1,0 +1,19 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Raw multi-GB B2SHARE snapshot files (>100 MB GitHub limit; reproduce via scripts/download_h277.sh)
+data/h277.g14.00512.tar.gz
+data/h277_00512/
+# Unsharded 281 MB copy (tracked in Git via data/h277_v2_shards/h277_v2_part_*.npz)
+data/h277_v2_full.npz
+
+# OS / Editor artifacts
+.DS_Store
+*.swp
+*.swo
+.vscode/

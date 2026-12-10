@@ -1,0 +1,41 @@
+{
+  "dataset": "h277 Solar neighborhood (3.5 kpc)",
+  "n_total_particles": 174520,
+  "n_train": 87260,
+  "n_test": 87260,
+  "n_ensemble": 5,
+  "upsample_factor": 60,
+  "enbid_c_h_opt": 0.3645099167718395,
+  "enbid_c_h_err": 0.0014910250454567718,
+  "paper1_h277_c_h": "0.3348 +/- 0.0016",
+  "cnf_test_nll_pre6d": 7.1520514488220215,
+  "timing_sec": {
+    "enbid_bw": 4.081758499145508,
+    "enbid_opt": 21.54232668876648,
+    "enbid_sample": 1.0533294677734375,
+    "cnf_train": 1357.57,
+    "cnf_sample": 3.031987190246582
+  },
+  "opt_enbid_vs_cnf": {
+    "n_repeats": 5,
+    "val_auc_mean": 0.5762746522209609,
+    "val_auc_std": 0.00040140760642034303,
+    "lp_enbid_mean": -0.7241181850433349,
+    "lp_enbid_std": 0.002899025968035215,
+    "lp_cnf_mean": -0.6849436163902283,
+    "lp_cnf_std": 0.003679648011474722,
+    "paper1_table_C1_lp_enbid": "-0.736 +/- 0.003",
+    "paper1_table_C1_lp_cnf": "-0.681 +/- 0.003"
+  },
+  "small_enbid_vs_cnf": {
+    "val_auc": 0.7793200267985858,
+    "lp_small_enbid": -1.2727457284927368,
+    "lp_cnf": -0.6184964179992676
+  },
+  "patch15_counts": {
+    "progenitors": 456,
+    "cnf": 167810,
+    "opt_enbid": 170751,
+    "small_enbid": 167315
+  }
+}
